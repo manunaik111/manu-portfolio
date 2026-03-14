@@ -1,70 +1,98 @@
-# Getting Started with Create React App
+# Manu — Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+> *Engineering the Predictive Future.*
 
-## Available Scripts
+A minimal, dark-mode personal portfolio built with React. Clean typography, subtle animations, and zero clutter.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## Live
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+🔗 [manu-portfolio.vercel.app](https://manu-portfolio.vercel.app)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| Layer | Tech |
+|---|---|
+| Framework | React 18 |
+| Styling | Tailwind CSS + inline CSS variables |
+| Icons | Lucide React |
+| Fonts | Playfair Display · DM Sans |
+| Hosting | Vercel |
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Sections
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- **Hero** — Name, title, two CTAs
+- **Stack** — Languages, AI/ML, Cloud, Web technologies
+- **Projects** — Predictive Maintenance · Habit Tracker · Log Analyzer
+- **Timeline** — Education and internship experience
+- **Contact** — Email, GitHub, LinkedIn
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## Run Locally
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+# Clone the repo
+git clone https://github.com/manunaik111/manu-portfolio.git
+cd manu-portfolio
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+# Install dependencies
+npm install
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+# Start dev server
+npm start
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Opens at `http://localhost:3000`
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Project Structure
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```
+manu-portfolio/
+├── public/
+├── src/
+│   ├── App.jsx       ← all components and styles
+│   └── index.js
+├── tailwind.config.js
+└── package.json
+```
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Customisation
 
-### Analyzing the Bundle Size
+All content lives at the top of `App.jsx` in three arrays:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```js
+const STACK    = [ ... ]   // tech chips
+const PROJECTS = [ ... ]   // project cards  ← update link: "#" with real URLs
+const TIMELINE = [ ... ]   // experience items
+```
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## Deploy
 
-### Advanced Configuration
+```bash
+git add .
+git commit -m "update"
+git push
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Vercel auto-deploys on every push. No manual steps needed.
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## Contact
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Manu P Naik**
+· [manupnaik639@gmail.com](mailto:manupnaik639@gmail.com)
+· [LinkedIn](https://www.linkedin.com/in/manu-naik-73bb702a7)
+· [GitHub](https://github.com/manunaik111)
